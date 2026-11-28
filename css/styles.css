@@ -1,0 +1,45 @@
+/* Variables para los color */
+:root {
+  --color-line: #e0dfdf;
+  --color-icon-light: #ffffff;
+  --color-footer-bg: #ce9140;
+}
+
+/* Body */
+body {
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+}
+
+/* Altura del menú hamburguesa */
+header #navbarNav {
+  height: auto;
+}
+
+/* Tamaño de la imagen del logo */
+header .logo {
+  width: 40px;
+  height: 40px;
+}
+
+/* Tamaño de la imagen del avatar */
+main .avatar {
+  width: 200px;
+  height: 200px;
+}
+
+/* Líneas decorativas entre estrellas */
+.line {
+  width: 100px;
+  height: 2px;
+  background-color: var(--color-line);
+}
+
+/* Íconos de redes sociales */
+.redes a i {
+  color: var(--color-icon-light) !important;
+}
+
+/* Pie de página */
+footer {
+  background-color: var(--color-footer-bg);
+}
